@@ -16,8 +16,7 @@ ui.addButton("Random button", true, () -> yourClass.method(yourParameter) );
 **Arguments:**
 1. Button text.
 2. Whether or not to add a *"Success/failed"* label next to the button.
-3. A lambda expression that defines the wanted callback method. The method should return a boolean value.
-This boolean value is used to determine the state of the (optional) *"Success/failed"* label.
+3. A lambda expression that defines the wanted callback method. The method should return a boolean value. This boolean value is used to determine the state of the (optional) *"Success/failed"* label.
 
 See the file `UI.java` for the other UI constructing methods.
 
